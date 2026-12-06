@@ -2,13 +2,10 @@ import Link from "next/link";
 export default function Home() {
   return (
     <main>
-      <h1>I am John Viel Limocon</h1>
+      <h1>I am Cyrel Genosas</h1>
 
-      <p>
-        usa ka IT student nga interested
-        in learning programming and web development.
-        I enjoy creating simple websites and projects.
-      </p>
+      <p>I am an IT student who is interested in learning programming and web development.</p>
+      <p> I enjoy creating simple websites and working on different projects.</p>
 
       <Link
         href="/projects"
